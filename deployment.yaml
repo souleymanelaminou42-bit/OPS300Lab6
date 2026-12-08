@@ -12,8 +12,10 @@ spec:
       labels:
         app: webserver
     spec:
+      imagePullSecrets:
+        - name: creds
       containers:
         - name: nginx
-          image: nginx:alpine
+          image: registry.assign.smahaman-laminou.300.ops:5000/nginx:alpine
           ports:
             - containerPort: 80

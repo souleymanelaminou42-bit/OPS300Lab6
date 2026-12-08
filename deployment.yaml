@@ -16,6 +16,6 @@ spec:
         - name: creds
       containers:
         - name: nginx
-          image: registry.assign.smahaman-laminou.300.ops:5000/nginx:alpine
+          image: registry.assign.smahaman-laminou.300.ops:5000/lab6:alpine
           ports:
             - containerPort: 80
